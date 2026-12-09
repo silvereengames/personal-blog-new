@@ -175,8 +175,4 @@ function parsePostContent(htmlString) {
     return processedHtml;
 }
 
-module.exports = { parsePostContent };
-
-module.exports = { parsePostContent };
-
-module.exports = { parsePostContent };
+export { parsePostContent };

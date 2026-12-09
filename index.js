@@ -6,7 +6,6 @@ import rateLimit from 'express-rate-limit';
 import { parsePostContent } from './utils/shortcodes.js'; // Note: .js extension is required in ESM
 
 const app = express();
-dotenv.config();
 
 const port = process.env.PORT || 3000;
 var devMode = process.env.DEV_MODE || false;
