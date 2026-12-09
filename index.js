@@ -1,11 +1,12 @@
+import 'dotenv/config';
+import express from 'express';
 import PocketBase from 'pocketbase';
-const express = require('express')
-const app = express()
-import dotenv from "dotenv";
-const sanitizeHtml = require("sanitize-html");
+import sanitizeHtml from 'sanitize-html';
+import rateLimit from 'express-rate-limit';
+import { parsePostContent } from './utils/shortcodes.js'; // Note: .js extension is required in ESM
+
+const app = express();
 dotenv.config();
-const rateLimit = require('express-rate-limit');
-const { parsePostContent } = require('./utils/shortcodes');
 
 const port = process.env.PORT || 3000;
 var devMode = process.env.DEV_MODE || false;
